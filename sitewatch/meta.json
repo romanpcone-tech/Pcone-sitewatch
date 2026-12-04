@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "mode": "nightly",
-  "started_at": "2026-12-03T00:28:30+02:00",
-  "ended_at": "2026-12-03T00:28:30+02:00",
+  "started_at": "2026-12-04T03:58:18+02:00",
+  "ended_at": "2026-12-04T03:58:18+02:00",
   "urls_checked": 1230,
   "canon_sha256": "59f512238b2dbcccbc405baeff652ceab7418e3e79d9a8883f5f362ed2bba396",
   "status": "ok",
-  "last_run_utc": "2026-12-02T22:41:04+00:00",
-  "last_nightly_utc": "2026-12-02T22:41:04+00:00",
+  "last_run_utc": "2026-12-04T02:10:54+00:00",
+  "last_nightly_utc": "2026-12-04T02:10:54+00:00",
   "geometry": "ran",
   "rules_version": "v2"
 }
