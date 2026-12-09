@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-08T13:42:20+02:00",
-  "urls_checked": 1235,
+  "last_run": "2026-12-09T14:25:13+02:00",
+  "urls_checked": 1240,
   "published_at": "2026-11-04T23:04:48+02:00",
   "status": "ok",
   "fail_reason": "",
@@ -7350,7 +7350,7 @@
       "rule_id": "WARRANTY_RU",
       "url": "https://pconelab.co.il/ru/index.html",
       "first_seen": "2026-11-05T04:00:28+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -7358,7 +7358,7 @@
       "severity": "info",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 34
+      "times_seen": 35
     },
     "fe87be65cd6fe164b7c61fd52d68431a1c2732bf": {
       "rule_id": "HOURS_TEXT",
@@ -41944,7 +41944,7 @@
       "rule_id": "OLD_HEADER",
       "url": "https://pconelab.co.il/ar/index.html",
       "first_seen": "2026-11-18T10:17:21+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -41952,7 +41952,7 @@
       "severity": "critical",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 20
+      "times_seen": 21
     },
     "e73bed402cee48453da3c4862e4afc450dac6b50": {
       "rule_id": "OLD_HEADER",
@@ -42980,7 +42980,7 @@
       "rule_id": "OLD_HEADER",
       "url": "https://pconelab.co.il/en/index.html",
       "first_seen": "2026-11-18T10:17:21+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -42988,7 +42988,7 @@
       "severity": "critical",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 20
+      "times_seen": 21
     },
     "45ea24d888707fe8ab2a6e04892116aad1b8cc91": {
       "rule_id": "OLD_HEADER",
@@ -43036,7 +43036,7 @@
       "rule_id": "OLD_HEADER",
       "url": "https://pconelab.co.il/fr/index.html",
       "first_seen": "2026-11-18T10:17:21+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -43044,7 +43044,7 @@
       "severity": "critical",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 20
+      "times_seen": 21
     },
     "3cbe3077db3104d964ef1bfe75c45a644038e78f": {
       "rule_id": "OLD_HEADER",
@@ -43680,7 +43680,7 @@
       "rule_id": "OLD_HEADER",
       "url": "https://pconelab.co.il/",
       "first_seen": "2026-11-18T10:17:21+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -43688,7 +43688,7 @@
       "severity": "critical",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 20
+      "times_seen": 21
     },
     "ad4c7ae2344c166b43e96e557525002879d35193": {
       "rule_id": "OLD_HEADER",
@@ -45836,7 +45836,7 @@
       "rule_id": "OLD_HEADER",
       "url": "https://pconelab.co.il/ru/index.html",
       "first_seen": "2026-11-18T10:17:21+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -45844,7 +45844,7 @@
       "severity": "critical",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 20
+      "times_seen": 21
     },
     "edddf1796b2342be673947ca3b62952e047631c6": {
       "rule_id": "OLD_HEADER",
@@ -47474,7 +47474,7 @@
       "rule_id": "CACHE_BUST",
       "url": "https://pconelab.co.il/ar/index.html",
       "first_seen": "2026-12-07T11:32:29+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -47482,13 +47482,13 @@
       "severity": "info",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 2
+      "times_seen": 3
     },
     "aa46e0314d1bd391a8ded2bc42ac2fb6e3b475d0": {
       "rule_id": "CACHE_BUST",
       "url": "https://pconelab.co.il/en/index.html",
       "first_seen": "2026-12-07T11:32:29+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -47496,13 +47496,13 @@
       "severity": "info",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 2
+      "times_seen": 3
     },
     "469d014451782a3adcca19171602162dc7a7a4af": {
       "rule_id": "CACHE_BUST",
       "url": "https://pconelab.co.il/fr/index.html",
       "first_seen": "2026-12-07T11:32:29+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -47510,13 +47510,13 @@
       "severity": "info",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 2
+      "times_seen": 3
     },
     "8f24dbd49d76131c98633024641e1e29e83327ac": {
       "rule_id": "CACHE_BUST",
       "url": "https://pconelab.co.il/",
       "first_seen": "2026-12-07T11:32:29+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -47524,13 +47524,13 @@
       "severity": "info",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 2
+      "times_seen": 3
     },
     "aceb31510f8475a9ef12bcc59d28cc11a56f1de4": {
       "rule_id": "CACHE_BUST",
       "url": "https://pconelab.co.il/ru/index.html",
       "first_seen": "2026-12-07T11:32:29+02:00",
-      "last_seen": "2026-12-08T13:42:20+02:00",
+      "last_seen": "2026-12-09T14:25:13+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -47538,10 +47538,10 @@
       "severity": "info",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 2
+      "times_seen": 3
     }
   },
-  "started_at": "2026-12-08T13:42:20+02:00",
-  "last_nightly": "2026-12-08T13:42:20+02:00",
-  "last_nightly_utc": "2026-12-08T11:54:56+00:00"
+  "started_at": "2026-12-09T14:25:13+02:00",
+  "last_nightly": "2026-12-09T14:25:13+02:00",
+  "last_nightly_utc": "2026-12-09T12:37:59+00:00"
 }
