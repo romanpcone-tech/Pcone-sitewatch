@@ -127,7 +127,13 @@ class _Parser(HTMLParser):
             return
         if tag == "header":
             self.header_tags.append(attr.get("id", "") + " " + attr.get("class", "") + " " + ("data-arena" if "data-arena" in attr else ""))
-            if attr.get("id") != "hdr" and "data-arena" not in attr:
+            # Шапка сайта — только первый <header> страницы. Дальше идут <header> внутри статей
+            # и hero-блоки (class="...hero..."), это не шапка и не дефект.
+            self.header_index = getattr(self, "header_index", 0) + 1
+            is_hero = "hero" in (attr.get("class") or "").lower()
+            # Arena header — это header#hdr (старый дизайн) или header#hdr6 (новый, с 21.11.2026)
+            # либо любой header с data-arena.
+            if self.header_index == 1 and not is_hero and attr.get("id") not in {"hdr", "hdr6"} and "data-arena" not in attr:
                 self.blue_strip.append(f"<header> without Arena marker at line {line}")
         blob = (attr.get("class", "") + " " + attr.get("id", "")).lower()
         if "blue-strip" in blob or "bluestrip" in blob:
