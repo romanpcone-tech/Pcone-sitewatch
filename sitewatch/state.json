@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-17T08:55:39+02:00",
+  "last_run": "2026-12-18T08:19:51+02:00",
   "urls_checked": 1240,
   "published_at": "2026-11-04T23:04:48+02:00",
   "status": "ok",
@@ -7350,7 +7350,7 @@
       "rule_id": "WARRANTY_RU",
       "url": "https://pconelab.co.il/ru/index.html",
       "first_seen": "2026-11-05T04:00:28+02:00",
-      "last_seen": "2026-12-17T08:55:39+02:00",
+      "last_seen": "2026-12-18T08:19:51+02:00",
       "fixed_at": null,
       "recurrence": 0,
       "status": "open",
@@ -7358,7 +7358,7 @@
       "severity": "info",
       "closed_by": null,
       "closed_at": null,
-      "times_seen": 43
+      "times_seen": 44
     },
     "fe87be65cd6fe164b7c61fd52d68431a1c2732bf": {
       "rule_id": "HOURS_TEXT",
@@ -47541,7 +47541,7 @@
       "times_seen": 7
     }
   },
-  "started_at": "2026-12-17T08:55:39+02:00",
-  "last_nightly": "2026-12-17T08:55:39+02:00",
-  "last_nightly_utc": "2026-12-17T07:08:16+00:00"
+  "started_at": "2026-12-18T08:19:51+02:00",
+  "last_nightly": "2026-12-18T08:19:51+02:00",
+  "last_nightly_utc": "2026-12-18T06:32:59+00:00"
 }
